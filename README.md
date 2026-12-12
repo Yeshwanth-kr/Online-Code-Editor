@@ -1,43 +1,80 @@
-﻿# 🚀 Online Code Editor
-A sleek, browser-based code editor that allows users to write, compile, and execute code in real-time. Built for speed and accessibility, this tool eliminates the need for local environment setups for quick testing and logic building.
+﻿# Online Code Editor
 
-# ✨ Features
-* **Multi-Language Support**: Write and run code in popular languages like C++, Java, and Python.
-* **Real-time Execution**: Instant feedback with integrated compiler support.
-* **Interactive UI**: Clean, minimalist interface designed for focus and productivity.
-* **Customizable Editor**: Equipped with syntax highlighting and auto-indentation.
-* **Responsive Design**: Fully functional across desktops, tablets, and mobile devices.
+A lightweight, browser-based **HTML, CSS, and JavaScript** playground for writing, testing, and previewing front-end snippets in real time without any build tools or server setup.
 
-# 🛠️ Tech Stack
-* **Frontend**: HTML5, CSS3, JavaScript
-* **Editor Engine**: [Monaco Editor / Ace Editor]
-* **API**: Integration with Judge0 or similar RapidAPI for code execution.
-* **Deployment**: Vercel
+**Live Demo:** [https://editor.yeshwanth.net](https://editor.yeshwanth.net)
 
-# 🚀 Getting Started
-Follow these steps to get the project up and running on your local machine.
+---
+
+## Features
+
+- **Multi-Panel Web Playground:** Dedicated editors for **HTML**, **CSS**, and **JavaScript** paired with a live **Result** `<iframe>` preview.
+- **Toggleable Split Workspace:** Show or hide individual language and output panels on demand to maximize screen space.
+- **Debounced Live Updates & Manual Run:** Uses `jquery.ba-throttle-debounce` for smooth input handling alongside a dedicated **Run** trigger for instant execution.
+- **Zero-Backend Execution:** Runs entirely in the browser sandbox with no external compiler APIs or server round-trips.
+- **Responsive Layout:** Adapts cleanly across desktop, tablet, and mobile screens.
+
+---
+
+## Tech Stack
+
+- **Core:** HTML5, CSS3, Vanilla JavaScript (ES6+)
+- **Libraries:** jQuery (`v3.6.0`), `jquery.ba-throttle-debounce`
+- **Deployment:** Vercel
+
+---
+
+## Project Structure
+
+```text
+├── src/
+│   ├── jquery-3.6.0.min.js             # Bundled jQuery library
+│   ├── jquery.ba-throttle-debounce.js  # Input throttling and debouncing utility
+│   ├── script.js                       # Panel toggles and live iframe compilation logic
+│   └── style.css                       # Responsive split-pane layout and editor styling
+├── index.html                          # Main editor markup and SEO metadata
+├── sitemap.xml                         # XML sitemap for search engine indexing
+├── robots.txt                          # Crawler directives
+├── LICENSE                             # MIT License
+└── README.md                           # Project documentation
+```
+
+---
+
+## Local Development
+
 ### Prerequisites
-* A modern web browser (Chrome, Firefox, or Brave).
-### Installation
-1. Clone the repository
-2. Navigate to the project directory
-3. Install dependencies
-4. Run the application
 
-# 📂 Project Structure
-## 🤝 Contributing
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create.
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+- A modern web browser (Chrome, Firefox, Edge, or Brave)
+- Optional: VS Code **Live Server** extension
 
-# 📄 License
+### Setup & Run
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Yeshwanth-kr/Online-Code-Editor.git](https://github.com/Yeshwanth-kr/Online-Code-Editor.git)
+   cd Online-Code-Editor
+   ```
+
+2. **Launch the editor:**
+   Open `index.html` directly in your browser or start it via VS Code **Live Server**.
+
+---
+
+## Deployment
+
+Hosted on **Vercel** at [https://editor.yeshwanth.net](https://editor.yeshwanth.net) with automatic deployments triggered on pushes to `main`.
+
+---
+
+## License
+
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 
-Contact: [Yeshwanth Krishna](https://yeshwanth.online)
+## Author
 
-Project Link: [Click here to visit the project](https://editor.yeshwanth.online)
+**V Yeshwanth Krishna**  
+Portfolio: [https://yeshwanth.net](https://yeshwanth.net)  
+GitHub: [@Yeshwanth-kr](https://github.com/Yeshwanth-kr)

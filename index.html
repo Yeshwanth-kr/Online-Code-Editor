@@ -1,49 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Online Code Editor</title>
-        <link rel="stylesheet" href="src/style.css" />
-        <script src="src/jquery-3.6.0.min.js"></script>
-        <script src="src/jquery.ba-throttle-debounce.js"></script>
-    </head>
-    <body>
-        <div id="container">
-            <div id="heading">Online Code Editor</div>
-            <ul id="btn-box">
-                <li id="html" class="btn selected">HTML</li>
-                <li id="css" class="btn">CSS</li>
-                <li id="js" class="btn">JavaScript</li>
-                <li id="result" class="btn selected">Result</li>
-            </ul>
-            <div class="run-btn" onclick="run()">Run</div>
-        </div>
-        <div class="editor">
-            <textarea
-                id="html-container"
-                class="panel nh"
-                cols="30"
-                rows="10"
-                placeholder="HTML"
-            ></textarea>
-            <textarea
-                id="css-container"
-                class="panel hidden"
-                cols="30"
-                rows="10"
-                placeholder="CSS"
-            ></textarea>
-            <textarea
-                id="js-container"
-                class="panel hidden"
-                cols="30"
-                rows="10"
-                placeholder="JavaScript"
-            ></textarea>
-            <iframe id="result-container" class="panel nh"></iframe>
-        </div>
-        <script src="src/script.js"></script>
-    </body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Code Editor — Live HTML, CSS &amp; JavaScript Playground</title>
+    <meta
+      name="description"
+      content="Lightweight, browser-based HTML, CSS, and JavaScript live code editor with toggleable split panels, debounced updates, and instant iframe preview."
+    />
+    <meta name="author" content="V Yeshwanth Krishna" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://editor.yeshwanth.net/" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://editor.yeshwanth.net/" />
+    <meta
+      property="og:title"
+      content="Online Code Editor — Live HTML, CSS &amp; JavaScript Playground"
+    />
+    <meta
+      property="og:description"
+      content="Write, test, and preview HTML, CSS, and JavaScript side by side directly in your browser."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Online Code Editor — Live HTML, CSS &amp; JavaScript Playground"
+    />
+    <meta
+      name="twitter:description"
+      content="Write, test, and preview HTML, CSS, and JavaScript side by side directly in your browser."
+    />
+
+    <!-- Icon -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>"
+    />
+
+    <!-- Styles & Scripts -->
+    <link rel="stylesheet" href="src/style.css" />
+    <script src="src/jquery-3.6.0.min.js"></script>
+    <script src="src/jquery.ba-throttle-debounce.js"></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Online Code Editor",
+        "url": "https://editor.yeshwanth.net/",
+        "description": "Browser-based HTML, CSS, and JavaScript code editor with toggleable split panels and real-time iframe preview.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "author": {
+          "@type": "Person",
+          "name": "V Yeshwanth Krishna",
+          "url": "https://yeshwanth.net/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="container">
+      <div id="heading">Online Code Editor</div>
+      <ul id="btn-box">
+        <li id="html" class="btn selected">HTML</li>
+        <li id="css" class="btn">CSS</li>
+        <li id="js" class="btn">JavaScript</li>
+        <li id="result" class="btn selected">Result</li>
+      </ul>
+      <div class="run-btn" onclick="run()">Run</div>
+    </div>
+    <div class="editor">
+      <textarea
+        id="html-container"
+        class="panel nh"
+        cols="30"
+        rows="10"
+        placeholder="HTML"
+      ></textarea>
+      <textarea
+        id="css-container"
+        class="panel hidden"
+        cols="30"
+        rows="10"
+        placeholder="CSS"
+      ></textarea>
+      <textarea
+        id="js-container"
+        class="panel hidden"
+        cols="30"
+        rows="10"
+        placeholder="JavaScript"
+      ></textarea>
+      <iframe id="result-container" class="panel nh"></iframe>
+    </div>
+    <script src="src/script.js"></script>
+  </body>
 </html>
