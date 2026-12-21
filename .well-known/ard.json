@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:editor.yeshwanth.net:llms",
+      "displayName": "Online Code Editor Documentation (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://editor.yeshwanth.net/llms.txt",
+      "representativeQueries": [
+        "What does Online Code Editor do?",
+        "Where is the live HTML CSS JS code editor?",
+        "Where is the source code for editor.yeshwanth.net?"
+      ]
+    }
+  ]
+}

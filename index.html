@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Online Code Editor — Live HTML, CSS &amp; JavaScript Playground</title>
+    <title>Online Code Editor — Live HTML, CSS & JavaScript Playground</title>
     <meta
       name="description"
       content="Lightweight, browser-based HTML, CSS, and JavaScript live code editor with toggleable split panels, debounced updates, and instant iframe preview."
@@ -12,41 +12,48 @@
     <meta name="author" content="V Yeshwanth Krishna" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://editor.yeshwanth.net/" />
+    <link rel="ard" href="/.well-known/ard.json" />
     <meta name="theme-color" content="#0f172a" />
+
+    <!-- Favicons & App Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://editor.yeshwanth.net/" />
     <meta
       property="og:title"
-      content="Online Code Editor — Live HTML, CSS &amp; JavaScript Playground"
+      content="Online Code Editor — Live HTML, CSS & JavaScript Playground"
     />
     <meta
       property="og:description"
       content="Write, test, and preview HTML, CSS, and JavaScript side by side directly in your browser."
     />
+    <meta property="og:image" content="https://editor.yeshwanth.net/og-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Online Code Editor — Live HTML, CSS & JavaScript Playground"
+    />
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Online Code Editor — Live HTML, CSS &amp; JavaScript Playground"
+      content="Online Code Editor — Live HTML, CSS & JavaScript Playground"
     />
     <meta
       name="twitter:description"
       content="Write, test, and preview HTML, CSS, and JavaScript side by side directly in your browser."
     />
-
-    <!-- Icon -->
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>"
-    />
+    <meta name="twitter:image" content="https://editor.yeshwanth.net/og-preview.png" />
 
     <!-- Styles & Scripts -->
     <link rel="stylesheet" href="src/style.css" />
     <script src="src/jquery-3.6.0.min.js"></script>
-    <script src="src/jquery.ba-throttle-debounce.js"></script>
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -55,6 +62,7 @@
         "@type": "WebApplication",
         "name": "Online Code Editor",
         "url": "https://editor.yeshwanth.net/",
+        "image": "https://editor.yeshwanth.net/og-preview.png",
         "description": "Browser-based HTML, CSS, and JavaScript code editor with toggleable split panels and real-time iframe preview.",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Any",

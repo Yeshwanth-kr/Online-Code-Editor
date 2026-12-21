@@ -1,0 +1,7 @@
+services:
+  online-code-editor:
+    build: .
+    container_name: online-code-editor
+    ports:
+      - "8080:80"
+    restart: unless-stopped

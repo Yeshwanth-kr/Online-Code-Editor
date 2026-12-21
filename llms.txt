@@ -1,0 +1,13 @@
+# Online Code Editor
+
+> A lightweight, browser-based HTML, CSS, and JavaScript code editor with live preview.
+
+## Key Links
+- [Live App](https://editor.yeshwanth.net/)
+- [Source Code](https://github.com/Yeshwanth-kr/Online-Code-Editor)
+- [Author Portfolio](https://yeshwanth.net/)
+- [ARD Manifest](https://editor.yeshwanth.net/.well-known/ard.json)
+
+## Features
+- Client-side HTML, CSS, and JavaScript editing with instant preview
+- Zero server-side dependencies or build step

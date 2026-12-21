@@ -1,0 +1,7 @@
+.git
+.github
+*.zip
+README.md
+LICENSE
+vercel.json
+docker-compose.yml
