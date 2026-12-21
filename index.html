@@ -75,8 +75,8 @@
       }
     </script>
   </head>
-  <body>
-    <div id="container">
+<body>
+    <header id="container">
       <div id="heading">Online Code Editor</div>
       <ul id="btn-box">
         <li id="html" class="btn selected">HTML</li>
@@ -85,8 +85,8 @@
         <li id="result" class="btn selected">Result</li>
       </ul>
       <div class="run-btn" onclick="run()">Run</div>
-    </div>
-    <div class="editor">
+    </header>
+    <main class="editor">
       <textarea
         id="html-container"
         class="panel nh"
@@ -108,8 +108,12 @@
         rows="10"
         placeholder="JavaScript"
       ></textarea>
-      <iframe id="result-container" class="panel nh"></iframe>
-    </div>
+      <iframe
+        id="result-container"
+        class="panel nh"
+        title="Live code preview"
+      ></iframe>
+    </main>
     <script src="src/script.js"></script>
   </body>
 </html>
